@@ -2,6 +2,7 @@
 
 This is a reminder for developers.
 
+0. Before preparing a release, change the version number in `appveyor.yml`.
 1. Use Appveyor to auto-build updates to the release branch (e.g., `build-1.6.0-256.zip`).
 2. Perform manual QA using pre-release builds.
 3. In case of regressions, repeat 1 & 2 until a stable release is ready
