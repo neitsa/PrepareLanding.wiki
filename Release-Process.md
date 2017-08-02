@@ -9,8 +9,8 @@ This is a reminder for developers.
 4. Update release notes wiki page (**including the release date**).
 5. Update `CHANGES.md` with contents of release wiki.
 6. Update versions on the following files:
-    - Update version number in `\About\About.xml`.
-    - Update version number in `\About\Version.xml`. 
+    - Update version number in `\output\PrepareLanding\About\About.xml`.
+    - Update version number in `\output\PrepareLanding\About\Version.xml`. 
     - Update version number in `\Properties\AssemblyInfo.cs`.
 7. Edit Appveyor build: rename zip to, e.g., `PrepareLanding-1.6.0.zip`.
     - Add release name and abridged release notes. Remove pre-release flag when finished.
