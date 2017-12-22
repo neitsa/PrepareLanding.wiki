@@ -19,11 +19,13 @@ The mod is quite easy to build as (mostly) everything is automatic. You need:
 
 In the Post-build event command line, you should see something like this:
 
-> if $(ConfigurationName) == Debug python $(ProjectDir)tools\pdb2mdb.py $(TargetPath)
+```
+if $(ConfigurationName) == Debug python $(ProjectDir)tools\pdb2mdb.py $(TargetPath)
 
-> if $(ConfigurationName) == Debug python $(ProjectDir)tools\copy_to_rimworld.py $(TargetDir) I:\rimworld_debug\RimWorld --output_dir $(ProjectDir)output\$(TargetName) --pdb --mdb
+if $(ConfigurationName) == Debug python $(ProjectDir)tools\copy_to_rimworld.py $(TargetDir) I:\rimworld_debug\RimWorld --output_dir $(ProjectDir)output\$(TargetName) --pdb --mdb
 
-> if $(ConfigurationName) == Release xcopy $(TargetPath) $(ProjectDir)output\PrepareLanding\Assemblies
+if $(ConfigurationName) == Release xcopy $(TargetPath) $(ProjectDir)output\PrepareLanding\Assemblies
+```
 
 Simply replace the hard-coded path (`I:\rimworld_debug\RimWorld`) with your own path to your RimWorld game location. The python scripts will copy all files from the mod to the RimWorld location.Please note that it works **only for a debug configuration**.
 
