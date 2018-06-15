@@ -15,5 +15,7 @@ This is a reminder for developers.
 7. Edit Appveyor build: rename zip to, e.g., `PrepareLanding-1.6.0.zip`.
     - Add release name and abridged release notes. Remove pre-release flag when finished.
 8. Upload to steam.
+    - Put a file named `PublishedFileId.txt` in `common\RimWorld\Mods\PrepareLanding\About`
+        - it must contain the mod id (same as the mod url on steam)
     - Add abridged changelog on steam
 9. Update Ludeon forum thread.
